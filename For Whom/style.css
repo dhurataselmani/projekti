@@ -1,0 +1,17 @@
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+
+.hero-section {
+  min-height: 80vh;
+  background:
+    linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url("../Home/IMAGES/istockphoto-1031384160-612x612.jpg") center/cover no-repeat;
+}
+
+.hero-text {
+  font-size: 12px;
+  line-height: 1.7;
+  max-width: 520px;
+}
